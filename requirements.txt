@@ -1,0 +1,4 @@
+jittor
+tqdm
+prefetch_generator
+scikit-image

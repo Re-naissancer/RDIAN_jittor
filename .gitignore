@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 数据集（太大，不上传）
+datasets/IRSTD-1K/
+
+# 模型权重文件（太大，不上传）
+params/*.pth
+params/*.pkl
+RDIAN_pytorch/params/*.pth
+RDIAN_pytorch/params/*.pkl
+
+# 训练/测试输出目录
+resultmydata/
+testresult/
+RDIAN_pytorch/resultmydata/
+RDIAN_pytorch/testresult/
+
+# Jittor 编译缓存
+__jitcache__/
+.jittor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
